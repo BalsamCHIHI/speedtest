@@ -1,5 +1,16 @@
 [
   {
+    "name": "# Local Server #",
+    "server": "/speedtest/",
+    "id": 0,
+    "dlURL": "backend/garbage.php",
+    "ulURL": "backend/empty.php",
+    "pingURL": "backend/empty.php",
+    "getIpURL": "backend/getIP.php",
+    "sponsorName": "Local Server",
+    "sponsorURL": "http://127.0.0.1/"
+  },
+  {
     "name": "Amsterdam, Netherlands",
     "server": "//ams.speedtest.clouvider.net/backend",
     "id": 51,
